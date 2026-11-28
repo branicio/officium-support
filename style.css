@@ -262,7 +262,7 @@ footer nav a { margin:0 8px; border:none; }
   .plans { grid-template-columns:1fr; }
 }
 
-/* ---- Language tabs (EN · PT · ES · FR · IT · DE) ----
+/* ---- Language tabs (EN · PT · ES · FR · IT · DE · PL) ----
    Sit in the hero under the gold rule; centred by the hero's text-align.
    Small caps and hairline gold, to match the eyebrow's restraint. */
 /* The pills outgrow a narrow screen's hero, whose overflow is hidden: let the
@@ -288,15 +288,14 @@ footer nav a { margin:0 8px; border:none; }
   background:var(--gold); border-color:var(--gold);
   color:var(--charcoal-2); font-weight:700;
 }
-/* Six pills (about 366px) wrapped 5 + 1 on a 375–390px phone, leaving one tab
-   alone on a second row. Tighter pills keep the six on one row down to 360px
-   (each stays at least 44px wide); below that, two even rows of three. */
-@media (max-width:480px) {
-  .langtabs { gap:6px; }
-  .langtab { min-width:44px; padding:7px 11px 6px; letter-spacing:.14em; }
-}
-@media (max-width:359px) {
-  .langtabs { display:inline-grid; grid-template-columns:repeat(3, auto); }
+/* Seven pills do not fit one row of a phone's hero (at least 7 x 44px plus the
+   gaps against 312px of a 360px screen), and a free wrap would leave one or two
+   tabs alone on a second row. Below 520px every pill gets the same 52px width
+   (a 44px touch target and more) and the bar is capped at four of them, so it
+   wraps 4 + 3, both rows centred. */
+@media (max-width:520px) {
+  .langtabs { gap:6px; max-width:226px; }
+  .langtab { width:52px; padding:7px 0 6px; letter-spacing:.14em; }
 }
 
 /* ---- Language sections ----

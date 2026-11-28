@@ -22,23 +22,26 @@
        data-i18n-aria-es="Ícono de la aplicación Officium"
        data-i18n-aria-fr="Icône de l’application Officium"
        data-i18n-aria-it="Icona dell’app Officium"
-       data-i18n-aria-de="App-Symbol von Officium"></div>
+       data-i18n-aria-de="App-Symbol von Officium"
+       data-i18n-aria-pl="Ikona aplikacji Officium"></div>
   <div class="wordmark">Officium</div>
   <p class="sub" data-i18n-en="Legal notice"
      data-i18n-pt="Aviso legal"
      data-i18n-es="Aviso legal"
      data-i18n-fr="Mentions légales"
      data-i18n-it="Note legali"
-     data-i18n-de="Impressum">Impressum · Legal notice</p>
+     data-i18n-de="Impressum"
+     data-i18n-pl="Nota prawna">Impressum · Legal notice</p>
   <div class="rule"></div>
   <div class="langtabs" role="tablist" aria-label="Language"
-       data-i18n-aria-en="Language" data-i18n-aria-pt="Idioma" data-i18n-aria-es="Idioma" data-i18n-aria-fr="Langue" data-i18n-aria-it="Lingua" data-i18n-aria-de="Sprache">
+       data-i18n-aria-en="Language" data-i18n-aria-pt="Idioma" data-i18n-aria-es="Idioma" data-i18n-aria-fr="Langue" data-i18n-aria-it="Lingua" data-i18n-aria-de="Sprache" data-i18n-aria-pl="Język">
     <button type="button" role="tab" class="langtab" data-lang-target="en" aria-label="English">EN</button>
     <button type="button" role="tab" class="langtab" data-lang-target="pt" aria-label="Português">PT</button>
     <button type="button" role="tab" class="langtab" data-lang-target="es" aria-label="Español">ES</button>
     <button type="button" role="tab" class="langtab" data-lang-target="fr" aria-label="Français">FR</button>
     <button type="button" role="tab" class="langtab" data-lang-target="it" aria-label="Italiano">IT</button>
     <button type="button" role="tab" class="langtab" data-lang-target="de" aria-label="Deutsch">DE</button>
+    <button type="button" role="tab" class="langtab" data-lang-target="pl" aria-label="Polski">PL</button>
   </div>
 </header>
 
@@ -47,7 +50,7 @@
   <!-- ============================================================ ENGLISH ==
        One section per site language, switched by the language bar like every other
        page; with no JS they all stack. site.js stamps role="tabpanel" and aria-hidden;
-       never hand-author those. The ids en / pt / es / fr / it / de are the deep-link
+       never hand-author those. The ids en / pt / es / fr / it / de / pl are the deep-link
        anchors. Text: Marketing/legal-eu/eu_legal_texts.py impressum_section(),
        never retyped. -->
   <section data-lang="en" id="en" lang="en" aria-label="English">
@@ -157,15 +160,33 @@
 
   </section>
 
+  <!-- ============================================================= POLSKI == -->
+  <section data-lang="pl" id="pl" lang="pl" aria-label="Polski">
+
+    <section class="legal">
+      <h2>Usługodawca</h2>
+      <p>Usługodawca prowadzący tę witrynę i aplikację Officium:</p>
+      <p>Paulo Branicio<br>715 De La Fuente St<br>Monterey Park, CA 91754<br>Stany Zjednoczone</p>
+      <h2>Kontakt</h2>
+      <p>E-mail: <a href="mailto:braniapps@gmail.com">braniapps@gmail.com</a><br>Telefon: <a href="tel:+16263809714">+1 626 380 9714</a></p>
+      <h2>Hosting</h2>
+      <p>GitHub, Inc., 88 Colin P. Kelly Jr. Street, San Francisco, CA 94107, USA</p>
+      <h2>Pozasądowe rozwiązywanie sporów konsumenckich</h2>
+      <p>O ile prawo kraju konsumenta tego nie wymaga, nie uczestniczymy w postępowaniach przed podmiotem uprawnionym do pozasądowego rozwiązywania sporów konsumenckich.</p>
+      <p>Prywatność: zob. naszą <a href="privacy.html">politykę prywatności</a>.</p>
+    </section>
+
+  </section>
+
 </main>
 
 <footer>
   <div class="brand">Officium — 1962 Roman Breviary</div>
   <nav>
-    <a href="index.html" data-i18n-en="Support" data-i18n-pt="Suporte" data-i18n-es="Soporte" data-i18n-fr="Assistance" data-i18n-it="Assistenza" data-i18n-de="Support">Support</a> ·
-    <a href="privacy.html" data-i18n-en="Privacy Policy" data-i18n-pt="Política de Privacidade" data-i18n-es="Política de Privacidad" data-i18n-fr="Politique de confidentialité" data-i18n-it="Informativa sulla privacy" data-i18n-de="Datenschutzerklärung">Privacy Policy</a> ·
-    <a href="terms.html" data-i18n-en="Terms of Use" data-i18n-pt="Termos de Uso" data-i18n-es="Términos de Uso" data-i18n-fr="Conditions d’utilisation" data-i18n-it="Condizioni d’uso" data-i18n-de="Nutzungsbedingungen">Terms of Use</a> ·
-    <a href="impressum.html" data-i18n-en="Legal notice" data-i18n-pt="Aviso legal" data-i18n-es="Aviso legal" data-i18n-fr="Mentions légales" data-i18n-it="Note legali" data-i18n-de="Impressum">Legal notice</a>
+    <a href="index.html" data-i18n-en="Support" data-i18n-pt="Suporte" data-i18n-es="Soporte" data-i18n-fr="Assistance" data-i18n-it="Assistenza" data-i18n-de="Support" data-i18n-pl="Wsparcie">Support</a> ·
+    <a href="privacy.html" data-i18n-en="Privacy Policy" data-i18n-pt="Política de Privacidade" data-i18n-es="Política de Privacidad" data-i18n-fr="Politique de confidentialité" data-i18n-it="Informativa sulla privacy" data-i18n-de="Datenschutzerklärung" data-i18n-pl="Polityka prywatności">Privacy Policy</a> ·
+    <a href="terms.html" data-i18n-en="Terms of Use" data-i18n-pt="Termos de Uso" data-i18n-es="Términos de Uso" data-i18n-fr="Conditions d’utilisation" data-i18n-it="Condizioni d’uso" data-i18n-de="Nutzungsbedingungen" data-i18n-pl="Warunki korzystania">Terms of Use</a> ·
+    <a href="impressum.html" data-i18n-en="Legal notice" data-i18n-pt="Aviso legal" data-i18n-es="Aviso legal" data-i18n-fr="Mentions légales" data-i18n-it="Note legali" data-i18n-de="Impressum" data-i18n-pl="Nota prawna">Legal notice</a>
   </nav>
 </footer>
 
