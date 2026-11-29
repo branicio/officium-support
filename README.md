@@ -20,7 +20,9 @@ Every page is in English, Brazilian Portuguese, Latin-American Spanish, French, 
 German and Polish — switched by the EN / PT / ES / FR / IT / DE / PL tabs in the hero (Italian from 1.6.0,
 deployed 2026-10-27 as `branicio/officium-support` `1b7b35c` and verified byte for byte;
 German from 1.7.0, deployed 2026-11-03 as `7050481` and `d15e928`, with `impressum.html`; the
-review fixes of 2026-11-04 are `e66ab44` (it) and `71fef86` (fr); Polish from 1.9.0, 2026-11-28). A `#en` / `#pt` / `#es` / `#fr` / `#it` / `#de` / `#pl`
+review fixes of 2026-11-04 are `e66ab44` (it) and `71fef86` (fr); the subscription prices of
+2026-11-10, $4.49 a month and $14.99 a year in the index and the Terms in six languages, Terms
+effective November 12, 2026, are `a65c452`, from `branicio/officium` `7cc15f9a`, verified live; Polish from 1.9.0, 2026-11-28). A `#en` / `#pt` / `#es` / `#fr` / `#it` / `#de` / `#pl`
 URL fragment deep-links straight into a language (it also wins over the
 remembered choice); these are the URLs the app uses:
 
