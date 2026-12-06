@@ -105,6 +105,31 @@ p { margin-bottom:14px; }
 }
 .tag { color:var(--muted); font-style:italic; margin-bottom:24px; }
 
+/* ---- Store badges ----
+   Apple's and Google's own artwork (badges/, never edited), one pair at the
+   top of every language panel. The sizes give the two badges the same visible
+   height: Apple's file is all badge; Google's translated files are 76.8% badge
+   (padding above and below), and its English file 67.2% with padding at the
+   sides too, hence .padded. The links drop the hairline other links carry. */
+.get { margin:-10px 0 30px; }
+.badges {
+  display:flex; flex-wrap:wrap; align-items:center; justify-content:center;
+  gap:2px 14px;
+}
+.badges a { display:block; border:none; border-radius:9px; transition:transform .2s; }
+.badges a:hover { transform:translateY(-2px); }
+.badges a:focus-visible { outline:2px solid var(--gold-deep); outline-offset:3px; }
+.badges img { display:block; width:auto; }
+.badges .as { height:50px; }
+.badges .gp { height:65px; }
+.badges .gp.padded { height:74px; margin:-5px -12px -4px; }
+@media (max-width:460px) {
+  .badges { gap:0 12px; }
+  .badges .as { height:44px; }
+  .badges .gp { height:57px; }
+  .badges .gp.padded { height:65px; margin:-4px -11px; }
+}
+
 /* ---- Feature grid ---- */
 .grid { display:grid; grid-template-columns:repeat(2,1fr); gap:16px; }
 .card {
