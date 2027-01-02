@@ -1,7 +1,8 @@
 # Officium — Support
 
 Support site for **Officium: 1962 Roman Breviary**, an iOS and Android app for
-praying the traditional Roman Breviary (1962 typical edition) — Latin beside English,
+praying the traditional Roman Breviary (1962 typical edition; since 1.11.0 the reader can choose
+the books before 1955 instead, for Holy Week or for the whole year) — Latin beside English,
 Brazilian Portuguese, Latin-American Spanish, French, Italian, German or Polish, correct for every day and
 fully offline.
 
